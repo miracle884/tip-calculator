@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1 class="logo">
+    S P L I <br>
+    T T E R
+</h1>
+
+<div class="container">
+
+    <div class="left">
+
+        <label>Bill</label>
+
+        <div class="input-box">
+            <span>$</span>
+            <input type="number" id="bill" placeholder="0">
+        </div>
+
+        <label>Select Tip %</label>
+
+        <div class="buttons">
+
+            <button class="tip-btn">5%</button>
+            <button class="tip-btn">10%</button>
+            <button class="tip-btn">15%</button>
+            <button class="tip-btn">25%</button>
+            <button class="tip-btn">50%</button>
+
+            <input type="number" id="customTip" placeholder="Custom">
+
+        </div>
+
+        <label>Number of People</label>
+
+        <div class="input-box">
+            <span>👤</span>
+            <input type="number" id="people" placeholder="0">
+        </div>
+
+    </div>
+
+    <div class="right">
+
+        <div class="result">
+
+            <div>
+                <h4>Tip Amount</h4>
+                <small>/ person</small>
+            </div>
+
+            <h2 id="tipAmount">$0.00</h2>
+
+        </div>
+
+        <div class="result">
+
+            <div>
+                <h4>Total</h4>
+                <small>/ person</small>
+            </div>
+
+            <h2 id="totalAmount">$0.00</h2>
+
+        </div>
+
+        <button id="reset">RESET</button>
+
+    </div>
+
+</div>
+
+    <script src="index.js"></script>
+    
+</body>
+</html>
